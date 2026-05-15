@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC "-//Hibernate/Hibernate Configuration DTD 3.0//EN" "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+	<session-factory>
+		<property name="hibernate.connection.driver_class">
+			com.microsoft.sqlserver.jdbc.SQLServerDriver</property>
+
+		<property name="hibernate.connection.url">
+			jdbc:sqlserver://localhost:1433;databaseName=QLTRO;encrypt=false</property>
+
+		<property name="hibernate.connection.username">sa</property>
+		<property name="hibernate.connection.password">123456789</property>
+
+		<property name="hibernate.dialect">
+			org.hibernate.dialect.SQLServer2012Dialect</property>
+
+		<property name="hibernate.show_sql">true</property>
+		<property name="hibernate.format_sql">true</property>
+
+		<property name="hibernate.hbm2ddl.auto">update</property>
+		<property name="hibernate.current_session_context_class">thread</property>
+		<property name="connection.charSet">UTF-8</property>
+		<property name="connection.characterEncoding">UTF-8</property>
+		<property name="connection.useUnicode">true</property>
+		<property name="hibernate.connection.url">
+			jdbc:sqlserver://localhost:1433;databaseName=QLTro;encrypt=true;trustServerCertificate=true;</property>
+		<property name="hibernate.connection.username">sa</property>
+		<property name="hibernate.connection.password">123456789</property>
+
+		<mapping class="entity.Phong" />
+		<mapping class="entity.KhachThue" />
+		<mapping class="entity.LichHen" />
+		<mapping class="entity.HoaDon" />
+		<mapping class="entity.TaiKhoan" />
+		<mapping class="entity.HopDong" />
+		<mapping class="entity.TinNhan" />
+		<mapping class="entity.SuaChua" />
+	</session-factory>
+</hibernate-configuration>
